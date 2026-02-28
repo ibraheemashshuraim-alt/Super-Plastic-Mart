@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ur" dir="ltr">
+<!-- Usually Urdu is RTL but we will mix English/Urdu and keep layout LTR for modern look while centering text -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Plastic Mart | بہترین پلاسٹک پروڈکٹس</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar has-glass">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-recycle text-gradient"></i>
+                <span class="logo-text">Super Plastic <span class="text-primary">Mart</span></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products / مصنوعات</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div class="cart-container">
+                    <button id="cart-btn" class="icon-btn" aria-label="Shopping Cart">
+                        <i class="fa-solid fa-shopping-cart"></i>
+                        <span id="cart-badge" class="badge pop-animation">0</span>
+                    </button>
+                    <!-- Cart Dropdown (Hidden by default) -->
+                    <div id="cart-dropdown" class="cart-dropdown has-glass hidden">
+                        <h4>Your Cart / آپ کی ٹوکری</h4>
+                        <div id="cart-items" class="cart-items">
+                            <p class="empty-cart">Cart is empty.</p>
+                        </div>
+                        <div class="cart-total">
+                            <span>Total:</span>
+                            <span id="cart-total-price">Rs 0</span>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-2">Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <span class="badge-pill pulse">✨ Premium Quality Plastics</span>
+            <h1 class="hero-title" style="padding-bottom: 5px;">
+                Aap ke ghar ke liye behtareen <br><span class="text-gradient">Plastic ke Bartan</span> aur Furniture
+            </h1>
+            <p class="hero-subtitle">
+                Paidaar, stylish, aur sasta plastic ka saamaan.<br>
+                <span dir="ltr"
+                    style="display:inline-block; margin-top:0.5rem; font-family:var(--font-body); font-size:1rem; color:var(--clr-text-muted);">Discover
+                    durable, stylish, and affordable plastic products designed for modern living.</span>
+            </p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary btn-lg shine-effect">Shop Now / Abhi Khareedein</a>
+                <a href="#about" class="btn btn-outline btn-lg">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image-container">
+            <div class="hero-main-image">
+                <img src="assets/hero_chair.png" alt="Premium Plastic Chair" class="main-product-img float-animation">
+                <div class="glow-effect"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories / Features -->
+    <section class="features">
+        <div class="feature-card has-glass lift-up">
+            <div class="feature-icon"><i class="fa-solid fa-chair text-primary"></i></div>
+            <h3>Furniture / Furniture</h3>
+            <p>Durable plastic chairs and tables.</p>
+        </div>
+        <div class="feature-card has-glass lift-up" style="animation-delay: 0.1s;">
+            <div class="feature-icon"><i class="fa-solid fa-box-open text-primary"></i></div>
+            <h3>Storage / Storage</h3>
+            <p>Airtight containers and organizers.</p>
+        </div>
+        <div class="feature-card has-glass lift-up" style="animation-delay: 0.2s;">
+            <div class="feature-icon"><i class="fa-solid fa-spoon text-primary"></i></div>
+            <h3>Kitchenware / Kitchenware</h3>
+            <p>Plates, bowls, and cutlery.</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="section-header">
+            <h2 class="section-title">Latest Products <br><span class="text-primary" style="font-size: 0.7em;">Nayi
+                    Masnooaat</span></h2>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="furniture">Furniture</button>
+                <button class="filter-btn" data-filter="kitchen">Kitchenware</button>
+                <button class="filter-btn" data-filter="storage">Storage</button>
+            </div>
+        </div>
+
+        <div id="product-grid" class="product-grid">
+            <!-- Products will be dynamically injected here by JS -->
+        </div>
+    </section>
+
+    <!-- Banner -->
+    <section class="promo-banner">
+        <div class="promo-content has-glass">
+            <h2>Special Discount! Khasoosi Riayat</h2>
+            <p>Get 20% off on all storage containers this week.</p>
+            <button class="btn btn-primary white-btn mt-2">Claim Offer</button>
+        </div>
+        <div class="promo-decoration blob"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-solid fa-recycle text-gradient"></i>
+                    <span class="logo-text">Super Plastic <span class="text-primary">Mart</span></span>
+                </div>
+                <p>Bringing high-quality plastic wares to your home. <br><span>Aap ke ghar ke liye behtareen
+                        plastic.</span></p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us / Raabta Karein</h4>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Main Market, City, PK</li>
+                    <li><i class="fa-solid fa-phone"></i> +92 300 1234567</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@superplastic.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Super Plastic Mart. Designed with <i class="fa-solid fa-heart text-primary"></i> by
+                Antigravity.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
